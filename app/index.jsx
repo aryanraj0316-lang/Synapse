@@ -1,3 +1,4 @@
+//This is main file
 import Stats from '@/components/Stats';
 import Subjects from '@/components/Subjects';
 import AsyncStorage from '@react-native-async-storage/async-storage';
