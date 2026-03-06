@@ -1,0 +1,18 @@
+// Firestore Rules for User ↔ Monitor App
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users data
+    match /users/{userId} {
+      allow read, write: if true; // TEMPORARY (we will secure later)
+    }
+
+    // Notifications data
+    match /notifications/{docId} {
+      allow read, write: if true; // TEMPORARY (we will secure later)
+    }
+  }
+}
